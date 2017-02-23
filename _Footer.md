@@ -1,0 +1,1 @@
+![](http://volta.pacitaproject.eu/wp-content/uploads/2012/07/banner_2.jpg)
